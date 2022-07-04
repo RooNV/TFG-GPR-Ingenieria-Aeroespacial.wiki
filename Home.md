@@ -1,0 +1,3 @@
+# **Regresión con Procesos Gaussianos para la estimación y predicción de trayectorias orbitales**
+
+Determinar con precisión la posición de un satélite es esencial para muchas aplicaciones científicas. Sin embargo, debido a errores en las observaciones y al conocimiento parcial de algunos fenómenos físicos que afectan a la trayectoria, la estimación de la posición del satélite puede propagarse a lo largo del tiempo. En este Trabajo Fin de Grado se emplea el método de regresión por procesos Gaussianos para estimar y predecir la posición de los satélites meteorológicos de la constelación NOAA.
